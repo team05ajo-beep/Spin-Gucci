@@ -1,0 +1,30 @@
+export interface Segment {
+  label: string;
+  color: string;
+  value: string; // The text sent to WA
+  textColor: string;
+  isZonk?: boolean;
+}
+
+// GANTI NOMOR WA DI SINI (Format internasional tanpa +)
+// Contoh: 6281234567890
+export const WA_NUMBER = "6282140976872"; 
+
+// Gucci Colors: 
+// Dark Green: #115740
+// Red: #db1f26
+// Gold: #c5a059
+// Black/Dark Grey: #1f2937
+
+export const WHEEL_SEGMENTS: Segment[] = [
+  { label: "IPHONE 16PM", color: "#c5a059", value: "iPhone 16 Pro Max", textColor: "#ffffff" }, // Gold
+  { label: "Rp 50.000", color: "#115740", value: "Uang Tunai Rp 50.000", textColor: "#ffffff" }, // Green
+  { label: "Rp 75.000", color: "#374151", value: "Uang Tunai Rp 75.000", textColor: "#ffffff" }, // Dark Grey
+  { label: "Rp 100.000", color: "#db1f26", value: "Uang Tunai Rp 100.000", textColor: "#ffffff" }, // Red
+  { label: "EMAS 1G", color: "#c5a059", value: "Logam Mulia 1 Gram", textColor: "#ffffff" }, // Gold
+  { label: "Rp 20.000", color: "#115740", value: "Uang Tunai Rp 20.000", textColor: "#ffffff" }, // Green
+  { label: "Rp 1 JUTA", color: "#374151", value: "Vantastis Rp 1.000.000", textColor: "#ffffff" }, // Dark Grey
+  { label: "Rp 2 JUTA", color: "#db1f26", value: "Jackpot Rp 2.000.000", textColor: "#ffffff" }, // Red
+];
+
+export const STORAGE_KEY = "gucci_event_spin_v2";
